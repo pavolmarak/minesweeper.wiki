@@ -1,6 +1,6 @@
 # Welcome to the Wiki page of Minesweeper.
 
-2018. &copy; Pavol Marak
+&copy; Pavol Marak. 2018
 
 
 
